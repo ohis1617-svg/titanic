@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Titanic Survival Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Titanic Survival Prediction/h2>
+    <form action = "/predict" methode="POST">
+        <label>Sex: </label>
+        <select name = "Sex">
+            <option value = "male">Male</option>
+            <option value = "female">Female</option>
+        </select><br>
+        <label>Fare: </label>
+        <input type="text" name="Fare"><br>
+        <input type="submit" value="predict">
+    </form>
+    {% if Prediction %}
+         <h3>Results: {{Prediction}}</h3>
+    {% endif %}         
+</body>
+</html>
